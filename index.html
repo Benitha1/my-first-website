@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Random Fun Facts</title>
+
+<style>
+body{
+font-family:Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#fact{
+margin-top:20px;
+font-size:22px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🎉 Random Fun Facts</h1>
+
+<p id="fact">Click below!</p>
+
+<button onclick="newFact()">Show Fact</button>
+
+<script>
+
+const facts=[
+"Octopuses have three hearts",
+"Bananas are berries",
+"Sharks existed before trees",
+"Honey never spoils",
+"A day on Venus is longer than a year",
+"Your brain uses about 20% energy",
+"Cats sleep most of the day",
+"Flamingos are born grey",
+"Some turtles breathe through their rear",
+"The Eiffel Tower grows in summer"
+];
+
+function newFact(){
+document.getElementById("fact").innerHTML=
+facts[Math.floor(Math.random()*facts.length)];
+}
+
+</script>
+
+</body>
+</html>
